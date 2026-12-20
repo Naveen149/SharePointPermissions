@@ -4,7 +4,7 @@ Responsive React dashboard for searching one user in a Microsoft 365 tenant and 
 
 <img width="2774" height="1542" alt="image" src="https://github.com/user-attachments/assets/7b6e18af-3084-42aa-93bb-3ea1675a0f36" />
 
-<img width="2774" height="1542" alt="image" src="https://github.com/user-attachments/assets/ec3339d9-8fcb-449f-9ee3-53f99e2b15e6" />
+<img width="2784" height="1574" alt="image" src="https://github.com/user-attachments/assets/46f4a1a8-72eb-4ac0-8e12-8c0a7ad85c30" />
 
 
 
