@@ -2,6 +2,9 @@
 
 Responsive React dashboard for searching one user in a Microsoft 365 tenant and reviewing access across SharePoint, Microsoft Entra groups, Teams, enterprise applications, and SSO assignments.
 
+<img width="2774" height="1542" alt="image" src="https://github.com/user-attachments/assets/7b6e18af-3084-42aa-93bb-3ea1675a0f36" />
+
+
 ## Development
 
 Requires Node.js 20 or later and npm.
